@@ -1,0 +1,6 @@
+langchain
+faiss-cpu
+pypdf
+sentence-transformers
+python-dotenv
+
